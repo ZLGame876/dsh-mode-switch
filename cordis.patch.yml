@@ -1,0 +1,3 @@
+- insert:
+    - id: mode-switch
+      name: '@local/dsh-mode-switch'

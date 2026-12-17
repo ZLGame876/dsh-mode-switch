@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session mode switch",
+    "description": "Adds a mode selector to the composer of an already-started session so you can switch the session's Agent mode without starting a new conversation. Switching is only allowed while no turn is running and applies from the next turn; the host's preset lock is intentionally bypassed by this plugin."
+  }
+}
